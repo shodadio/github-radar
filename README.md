@@ -1,7 +1,52 @@
 # GitHub Radar — everything found so far
 
-_Updated 30 Dec 2026 17:59 · 35 usable projects_
+_Updated 31 Dec 2026 07:57 · 44 usable projects_
 
+## [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Website
+- **What:** Lets AI assistants read and search Twitter, Reddit, YouTube, and other sites.
+- **Get it:** Open agent-reach.ai in your browser and use the cloud version
+- **Needs:** likely a paid cloud plan; free local version needs terminal
+- **Found:** 2026-12-31 · ★ 131,454
+## [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) — Mac app
+- **What:** Voice-controlled Mac assistant that sees your screen and clicks things for you.
+- **Get it:** Download Freefall-macOS.dmg from the Releases page and open it
+- **Needs:** macOS 14+ and an AI model API key
+- **Found:** 2026-12-31 · ★ 47,931
+## [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote) — Mac app/iPhone app
+- **What:** Streams your Mac's screen to your iPhone or browser over Tailscale or LAN.
+- **Get it:** Download the arm64 .dmg from Releases; iPhone app via TestFlight link
+- **Needs:** Tailscale account and TestFlight for iPhone app
+- **Found:** 2026-12-31 · ★ 20,658
+## [infiniflow/ragflow](https://github.com/infiniflow/ragflow) — Website
+- **What:** A hosted AI search engine that answers questions from your own documents.
+- **Get it:** Open cloud.ragflow.io in your browser and sign up
+- **Needs:** free cloud account; paid plans may exist
+- **Found:** 2026-12-31 · ★ 97,371
+## [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox) — Mac app
+- **What:** Turns an old Android phone into a touch control panel for your Mac.
+- **Get it:** Download the .dmg from the Releases page and double-click it
+- **Needs:** an old Android phone and its APK
+- **Found:** 2026-12-31 · ★ 21,332
+## [libracoder/kiri](https://github.com/libracoder/kiri) — Mac app
+- **What:** A free Docker Desktop alternative that runs containers on your Mac with a graphical app.
+- **Get it:** Download Kiri-0.3.4-arm64.dmg from the Releases page and double-click it
+- **Needs:** Apple Silicon Mac; free
+- **Found:** 2026-12-31 · ★ 19,869
+## [MattFaz/actuali](https://github.com/MattFaz/actuali) — iPhone app
+- **What:** iPhone app for tracking budgets and transactions with your own Actual Budget server
+- **Get it:** Download Actuali free from the App Store
+- **Needs:** an Actual Budget server to sync with
+- **Found:** 2026-12-31 · ★ 290
+## [AffPapa/neantik](https://github.com/AffPapa/neantik) — Mac app
+- **What:** Free Mac browser that keeps separate isolated profiles with their own cookies and proxy settings.
+- **Get it:** Download the .dmg from the Releases page and open it
+- **Needs:** Apple Silicon Mac, macOS 14 or newer
+- **Found:** 2026-12-31 · ★ 950
+## [iffuno/keyboop](https://github.com/iffuno/keyboop) — Mac app
+- **What:** Fixes mistyped text in the wrong keyboard layout and adds local voice dictation on Mac.
+- **Get it:** Download the .dmg from keyboop.com or the Releases page
+- **Needs:** Free; macOS 13+ and keyboard access permission
+- **Found:** 2026-12-31 · ★ 343
 ## [HerRei/local-upscale](https://github.com/HerRei/local-upscale) — Mac app/Website
 - **What:** Upscales and cleans up photos and videos offline on your own Mac.
 - **Get it:** Download the Mac app from localsr.com/download, or try the browser demo
