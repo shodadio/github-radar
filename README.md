@@ -1,6 +1,6 @@
 # GitHub Radar — everything found so far
 
-_Updated 01 Jan 2027 09:31 · 44 usable projects_
+_Updated 02 Jan 2027 09:51 · 44 usable projects_
 
 ## [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) — Website
 - **What:** Lets AI assistants read and search Twitter, Reddit, YouTube, and other sites.
